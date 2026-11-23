@@ -5,7 +5,7 @@
 */
 window.LANDING_CONFIG = {
   checkoutUrl: "https://pay.hotmart.com/P108282775R",
-  checkoutEnabled: true, // Checkout Hotmart confirmado aberto com formulario e preco R$ 47,90 em 01/11/2026.
-  priceLabel: "R$ 47,90",
-  checkoutLabel: "Quero acessar o guia — R$ 47,90"
+  checkoutEnabled: true, // Checkout Hotmart confirmado com o novo preco R$ 19,90 em 22/11/2026.
+  priceLabel: "R$ 19,90",
+  checkoutLabel: "Quero acessar o guia — R$ 19,90"
 };

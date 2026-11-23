@@ -192,3 +192,8 @@ body.cookie-choice-open .floating-buy{opacity:0!important;visibility:hidden!impo
  .cookie-panel>p{font-size:12px;line-height:1.5}
  .cookie-actions button{font-size:12px}
 }
+
+/* Preço atualizado — preço anterior preservado como referência visual. */
+.price-values{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:4px 0}
+.price-values .price-old{color:#c5d5d5;font-size:17px;font-weight:600;text-decoration:line-through;text-decoration-thickness:1.5px;opacity:.82}
+.price-values strong{margin:0}
